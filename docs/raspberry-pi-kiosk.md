@@ -20,7 +20,7 @@ Change these settings:
 |---|---|---|
 | **System Options → Boot / Auto Login** | *Desktop Autologin* | The Pi boots straight to the desktop with no password prompt. |
 | **Display Options → Screen Blanking** | *No* | The Pi never turns the screen off. The page has its own after-hours screensaver. |
-| **Localisation Options → Timezone** | *America → Denver* | **Important.** The 8 AM / 7 PM schedule and the clock use the Pi's time zone. |
+| **Localisation Options → Timezone** | *America → Denver* | **Important.** The 7 AM / 7 PM schedule and the clock use the Pi's time zone. |
 | **Advanced Options → Wayland** | *labwc* | This is the desktop the autostart step below expects. |
 | **Interface Options → SSH** | *Enable* (optional) | Lets you manage the Pi from another computer later without unplugging the TV. |
 
@@ -58,7 +58,7 @@ The Pi should boot straight into the scorecard.
 
 ## 4. Check it
 
-- **During the day (8 AM–7 PM):** the dashboard shows. The mouse cursor is hidden.
+- **During the day (7 AM–7 PM):** the dashboard shows. The mouse cursor is hidden.
 - **After hours:** the branded screensaver shows the logo and clock. It drifts slightly every minute so nothing burns into the TV.
 - **The header pill** is green when the data is current.
 

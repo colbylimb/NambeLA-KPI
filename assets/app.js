@@ -11,9 +11,9 @@
   // A day's counts arrive at ~11:59 PM that night; allow until 12:30 AM before flagging them late.
   var DUE_AFTER_MIN = 24 * 60 + 30;   // minutes after the start of a day that its data is due
 
-  // The dashboard shows from 8:00 AM until 7:00 PM; the branded screensaver runs the rest of the time.
+  // The dashboard shows from 7:00 AM until 7:00 PM; the branded screensaver runs the rest of the time.
   // Add ?mode=dashboard or ?mode=screensaver to the URL to force one (handy for testing).
-  var SHOW_FROM = 8, SHOW_UNTIL = 19;
+  var SHOW_FROM = 7, SHOW_UNTIL = 19;
 
   var METRICS = [
     { key: "rx",        name: "Rx Processed", unit: "prescriptions",  icon: "pill" },

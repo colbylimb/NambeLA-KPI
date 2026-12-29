@@ -69,7 +69,7 @@ To set it up, paste [`docs/power-automate-setup-prompt.md`](docs/power-automate-
 
 ## Display hours and screensaver
 
-The dashboard shows from **8 AM to 7 PM**. The rest of the time a branded screensaver shows the logo, the time and the date, and drifts slightly each minute to protect the TV. Change the hours with `SHOW_FROM` / `SHOW_UNTIL` at the top of `assets/app.js`. Add `?mode=dashboard` or `?mode=screensaver` to the URL to force one view.
+The dashboard shows from **7 AM to 7 PM**. The rest of the time a branded screensaver shows the logo, the time and the date, and drifts slightly each minute to protect the TV. Change the hours with `SHOW_FROM` / `SHOW_UNTIL` at the top of `assets/app.js`. Add `?mode=dashboard` or `?mode=screensaver` to the URL to force one view.
 
 ## Raspberry Pi kiosk
 
